@@ -1,86 +1,88 @@
-# Hi, I'm Berke Kırşallıoba 👋
+# Berke Kırşallıoba
 
-### Full-Stack .NET Developer | Enterprise Software & ERP Integrations
+### Software Engineer | Cybersecurity Engineer | .NET, AI & Automation
 
-I'm a software developer based in İzmir, Türkiye, specializing in **C#, ASP.NET Core, React, TypeScript, SQL, and enterprise software integrations**.
+Software and Cybersecurity Engineer based in İzmir, Türkiye, combining professional experience in enterprise software development, cybersecurity operations, IT systems and automation.
 
-I focus on building practical applications that solve real business problems, streamline operational workflows, and make complex business data easier to use.
+I focus on building secure, maintainable software solutions that solve real business problems.
 
-My background combines **software engineering, enterprise systems, and cybersecurity**, giving me a broader perspective on application development, security, and data integrity.
+## Professional Expertise
 
-## 🛠️ Tech Stack
+- **Software Engineering:** Full-stack development, REST APIs, software architecture and enterprise applications.
+- **Cybersecurity:** Over three years of professional experience in MSS, SOC operations, incident response, vulnerability management, SIEM and EDR/XDR.
+- **IT Systems & Cloud:** Microsoft Azure, Entra ID, Microsoft 365, Intune, Windows Server and infrastructure management.
+- **Enterprise Solutions:** ERP integrations, business process automation, data migration and financial reporting.
+- **AI-Native Engineering:** AI coding agents, context engineering, agent collaboration and development workflow automation.
 
-- **Backend:** C#, .NET, ASP.NET Core, REST APIs
-- **Frontend:** React, TypeScript, JavaScript, Angular, HTML, CSS
-- **Databases:** Microsoft SQL Server, Firebird SQL, Oracle SQL
-- **Enterprise Integration:** AKINSOFT Wolvox ERP, data migration, reporting, business process automation
-- **Additional Experience:** Cybersecurity, PowerShell, Python, cloud infrastructure
+## Technology Stack
 
-## 🚀 Selected Projects
+| Domain | Technologies |
+|---|---|
+| Backend | C#, .NET, ASP.NET Core, EF Core, Dapper, REST APIs |
+| Frontend | React, TypeScript, Angular, JavaScript, Tailwind CSS, Vite |
+| Databases | SQL Server, Firebird, PostgreSQL, Oracle SQL |
+| Cybersecurity | Qualys, Cortex XDR, Sophos Central, Datto EDR, RocketCyber SIEM |
+| IT & Cloud | Azure, Microsoft 365, Intune, Active Directory, Cloudflare, Datto RMM |
+| AI & Automation | OpenAI Codex, Claude Code, Python, PowerShell, Agent Skills, OpenSpec |
+| DevOps & Testing | Git, GitHub, Docker, Azure DevOps, IIS, xUnit, Playwright |
 
-### Ürün360 — ERP-Integrated Product Information Platform
+## Selected Projects
 
-A browser-based product information platform designed for retail and operational environments.
+| Project | Engineering Focus |
+|---|---|
+| BoardOS & DeveloperOS | AI-native software engineering, agent governance, context management and automated quality gates |
+| [Tekmert ERP](https://github.com/berkekirsallioba/tekmert-erp-showcase) | Enterprise web applications and ERP modernization |
+| [Görev Takip](https://github.com/berkekirsallioba/gorev-takip-showcase) | Enterprise task management, workflow automation and desktop notifications |
+| [WolvoxOrderSplit](https://github.com/berkekirsallioba/wolvoxordersplit-showcase) | Order management and procurement automation |
+| [OrderFlow](https://github.com/berkekirsallioba/orderflow-showcase) | Warehouse operations and barcode-based order fulfillment |
+| [Ürün360](https://github.com/berkekirsallioba/urun360-showcase) | ERP-integrated barcode and QR product lookup |
+| Patron360 | Enterprise analytics and scheduled data integration |
 
-- Barcode and QR-based product lookup
-- Product pricing, stock visibility, and image management
-- Responsive customer display and operator interfaces
-- ASP.NET Core API and React frontend
-- Wolvox ERP and Firebird integration
+[Explore the Enterprise Project Portfolio](https://github.com/berkekirsallioba/enterprise-project-showcase)
 
-🔗 [View Public Project Showcase](https://github.com/berkekirsallioba/urun360-showcase)
+## Cybersecurity & IT Engineering
 
-### OrderFlow — Order Preparation & Operations
+My professional cybersecurity experience includes:
 
-An ERP-integrated application focused on order preparation and operational workflows.
+- Managed Security Services and SOC operations
+- Incident response, threat hunting and security monitoring
+- Vulnerability management and remediation tracking
+- Endpoint protection and EDR/XDR administration
+- Identity and access management
+- Cloud security and IT infrastructure management
+- Security reporting and incident alerting automation
 
-- Barcode-based order processing
-- ERP integration and order synchronization
-- Workflow consistency and transaction safeguards
-- Operational UI and performance-oriented design
+Developed security automation workflows using Python, PowerShell and Datto RMM, contributing to a 35% reduction in incident response time.
 
-**Source code: Private**
+## AI-Native Engineering
 
-### Patron360 — Business Analytics & Management
+BoardOS & DeveloperOS is my personal engineering initiative focused on improving AI-assisted software development through:
 
-An enterprise analytics platform designed to help businesses work with ERP data.
+- Multi-role agent collaboration
+- Context engineering and task routing
+- Spec-driven development
+- Independent code review workflows
+- Human-in-the-loop approval mechanisms
+- Automated quality gates and evidence-based verification
 
-- C# / .NET and React-based architecture
-- Firebird source integration and SQL Server staging
-- Scheduled data synchronization with Hangfire
-- Evidence-based financial reporting and analytics development
+## Selected Certifications
 
-**Source code: Private**
+- Certified AppSec Practitioner (CAP) — The SecOps Group
+- Qualys Certified Specialist — VMDR
+- Qualys Certified Specialist — Web Application Scanning
+- Qualys Certified Specialist — Vulnerability Management
+- Qualys Certified Specialist — CyberSecurity Asset Management
 
-### WolvoxOrderSplit — Enterprise Order Management
+## Education
 
-A business application focused on complex order-splitting workflows.
+- M.Sc. in Software Engineering — İzmir Kâtip Çelebi University
+- B.Sc. in Computer Engineering — Karabük University
 
-- Order splitting and operational management
-- ERP data integration
-- Business-rule validation
-- Data consistency and duplicate-operation safeguards
+## Connect
 
-**Source code: Private**
-
-### Additional Enterprise Projects
-
-I've also worked on ERP applications, financial and operational reporting, database migration, and business process automation solutions.
-
-These projects involve integrating existing enterprise systems with modern application architectures.
-
-## 🎓 Background
-
-- **M.Sc. in Software Engineering** — İzmir Kâtip Çelebi University
-- **B.Sc. in Computer Engineering** — Karabük University
-- Professional experience in full-stack development, enterprise applications, and cybersecurity
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [linkedin.com/in/berkekirsallioba](https://www.linkedin.com/in/berkekirsallioba)
-- **Email:** [berke.kirsallioba@gmail.com](mailto:berke.kirsallioba@gmail.com)
-- **Location:** İzmir, Türkiye
+- [LinkedIn](https://www.linkedin.com/in/berkekirsallioba)
+- İzmir, Türkiye
 
 ---
 
-*Commercial and client-related application source code is kept private. Public showcases contain only approved, non-sensitive documentation and representative visuals.*
+Commercial application source code and confidential customer information are maintained privately. Public repositories contain non-sensitive project showcases, documentation and demonstration materials.
