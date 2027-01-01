@@ -32,7 +32,7 @@ I focus on building secure, maintainable software solutions that solve real busi
 |---|---|
 | BoardOS & DeveloperOS | AI-native software engineering, agent governance, context management and automated quality gates |
 | [Tekmert ERP](https://github.com/berkekirsallioba/tekmert-erp-showcase) | Enterprise web applications and ERP modernization |
-| [Görev Takip](https://github.com/berkekirsallioba/gorev-takip-showcase) | Enterprise task management, workflow automation and desktop notifications |
+| [Görev Takip](https://github.com/berkekirsallioba/gorev-takip-showcase) | ERP-integrated task management with subtasks, board and calendar views, and browser, phone and desktop reminders |
 | [WolvoxOrderSplit](https://github.com/berkekirsallioba/wolvoxordersplit-showcase) | Order management and procurement automation |
 | [OrderFlow](https://github.com/berkekirsallioba/orderflow-showcase) | Warehouse operations and barcode-based order fulfillment |
 | [Ürün360](https://github.com/berkekirsallioba/urun360-showcase) | ERP-integrated barcode and QR product lookup |
